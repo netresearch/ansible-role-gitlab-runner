@@ -14,7 +14,7 @@ jobs:
   # When enabled, route it through the shared reusable:
   #   molecule:
   #     name: Run molecule against role
-  #     uses: netresearch/.github/.github/workflows/ansible-molecule.yml@main
+  #     uses: lufox-digital/.github/.github/workflows/ansible-molecule.yml@main
   #     permissions:
   #       contents: read
   #     with:
@@ -23,7 +23,7 @@ jobs:
 
   lint:
     name: Lint role
-    uses: netresearch/.github/.github/workflows/ansible-lint.yml@main
+    uses: lufox-digital/.github/.github/workflows/ansible-lint.yml@main
     permissions:
       contents: read
     with:
