@@ -2,7 +2,7 @@
 galaxy_info:
   role_name: gitlab_runner
   namespace: netresearch
-  author: it@netresearch.de
+  author: it@lufox.de
   description: Ansible role that installs and configures GitLab runner.
   company: Lufox Digital GmbH
   license: AGPL-3.0-or-later
